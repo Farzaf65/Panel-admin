@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+public/assets/aistudio/Screenrecorder-*.mp4
+public/assets/aistudio/Screenshot_*.jpg
+public/assets/aistudio/file_00000000*.png
+public/assets/aistudio/Dai_ScroogeSHOP_*.html

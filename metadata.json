@@ -1,0 +1,8 @@
+{
+  "name": "Remix پنل مدیریت ربات تلگرام | Telegram Bot Manager",
+  "description": "پنل مدیریت پیشرفته ربات تلگرام با قابلیت احراز هویت خودکار شماره همراه، ارائه سرویس تست ۱ گیگ / ۱ روز، و کنترل سوئیچ خرید اشتراک.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

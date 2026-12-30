@@ -1,0 +1,17 @@
+[Unit]
+Description=Telegram Shop Bot Service (aiogram 3)
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/telegram-shop-bot
+ExecStart=/opt/telegram-shop-bot/venv/bin/python3 bot.py
+Restart=always
+RestartSec=5
+StandardOutput=append:/var/log/telegram-bot.log
+StandardError=append:/var/log/telegram-bot.error.log
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target

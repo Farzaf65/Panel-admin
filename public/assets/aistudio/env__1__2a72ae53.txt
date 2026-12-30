@@ -1,0 +1,2 @@
+PGUSER=neondb_owner
+PGPASSWORD=npg_F9jLAHetcN2S

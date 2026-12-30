@@ -1,0 +1,61 @@
+{
+  "settings": {
+    "botToken": "8882342448:AAGLgX38jQInQRKYzm5oAxm50rOpd4zgSpI",
+    "isPollingActive": true,
+    "adminTelegramId": "@Amireza_Support",
+    "welcomeMessage": "سلام {name} عزیز، به ربات تخصصی گیمینگ کاهش پینگ OpenVPN و WireGuard خوش آمدید! 🎮⚡\n\nبرای سفارش سرویس یا مدیریت حساب خود از منوی زیر استفاده کنید:",
+    "tutorialText": "📚 **راهنمای جامع اتصال و کاهش پینگ گیمینگ:**\n\n🔹 **اندروید و آیفون:**\n۱. نرم‌افزار AmneziaWG یا OpenVPN Connect را نصب نمایید.\n۲. متن کانفیگ دریافتی را کپی کرده و در اپلیکیشن اضافه کنید.\n۳. متصل شوید و بازی خود را اجرا کنید.\n\n🔹 **کامپیوتر (ویندوز):**\nنرم‌افزار Amnezia VPN یا OpenVPN Connect نسخه ویندوز را نصب کرده و فایل کانفیگ را درون آن وارد کنید.\n\n💡 **نکته:** برای حداقل پینگ و جیتر، از کابل LAN استفاده فرمایید.",
+    "supportText": "🎧 **پشتیبانی اختصاصی سرویس گیمینگ:**\n\nجهت راهنمایی، رفع مشکل در بازی‌ها یا تایید فیش کارت به کارت:\n👤 ارتباط مستقیم با ادمین: @Amireza_Support\n⏰ پاسخگویی: همه روزه از ۱۰ صبح الی ۲ بامداد",
+    "paymentCardNumber": "۶۰۳۷-۹۹۷۵-۸۸۸۲-۴۴۸۸",
+    "paymentCardOwner": "امیررضا - فروشگاه گیمینگ AR",
+    "minDepositToman": 20000
+  },
+  "services": [
+    {
+      "id": "srv_openvpn",
+      "name": "OpenVPN",
+      "type": "OpenVPN",
+      "title": "سرویس OpenVPN گیمینگ",
+      "description": "پروتکل امن OpenVPN با سرعت بالا، سازگار با انواع روتر، سیستم‌عامل‌های ویندوز و موبایل با پکت‌لاس صفر.",
+      "priceToman": 65000,
+      "durationDays": 30,
+      "trafficGB": 45,
+      "state": "active",
+      "disabledMessage": "⛔ سرویس OpenVPN در حال حاضر غیرفعال می‌باشد.",
+      "updatingMessage": "⚠️ این سرویس در حال به‌روزرسانی است، لطفاً کمی بعد دوباره تلاش کنید.",
+      "totalStock": 50,
+      "soldCount": 0,
+      "consumedCount": 0,
+      "configTemplate": "client\ndev tun\nproto udp\nremote 185.215.244.82 1194\nresolv-retry infinite\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\ncipher AES-256-GCM\nauth SHA256\nkey-direction 1\nverb 3\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIDQjCCAiqgAwIBAgIU...SAMPLE_OPENVPN_CA...\n-----END CERTIFICATE-----\n</ca>\n<cert>\n-----BEGIN CERTIFICATE-----\nMIIDPjCCAiqgAwIBAgIU...CLIENT_CERT...\n-----END CERTIFICATE-----\n</cert>\n<key>\n-----BEGIN PRIVATE KEY-----\n{client_private_key}\n-----END PRIVATE KEY-----\n</key>"
+    },
+    {
+      "id": "srv_wireguard",
+      "name": "WireGuard",
+      "type": "WireGuard",
+      "title": "سرویس WireGuard گیمینگ",
+      "description": "پروتکل مدرن و فوق‌سریع WireGuard با حداقل پینگ ممکن (۳۰-۴۵ میلی‌ثانیه) و بازدهی عالی برای بازی‌های آنلاین رقابتی.",
+      "priceToman": 79000,
+      "durationDays": 30,
+      "trafficGB": 60,
+      "state": "active",
+      "disabledMessage": "⛔ سرویس WireGuard در حال حاضر غیرفعال می‌باشد.",
+      "updatingMessage": "⚠️ این سرویس در حال به‌روزرسانی است، لطفاً کمی بعد دوباره تلاش کنید.",
+      "totalStock": 50,
+      "soldCount": 0,
+      "consumedCount": 0,
+      "configTemplate": "[Interface]\nAddress = 10.8.0.{ip}/24\nDNS = 1.1.1.1, 8.8.8.8\nPrivateKey = {client_private_key}\n\n[Peer]\nPublicKey = 320zNuT8Xp9jFvR5V6Lp4K9d3Qz0mH2wY7bS1qE4=\nEndpoint = 185.215.244.82:51820\nAllowedIPs = 0.0.0.0/0\nPersistentKeepalive = 25"
+    }
+  ],
+  "users": [],
+  "orders": [],
+  "logs": [
+    {
+      "id": "log_init",
+      "action": "راه‌اندازی سامانه",
+      "adminName": "سیستم",
+      "timestamp": "2026-10-07T12:00:00.000Z",
+      "details": "سامانه با دیتابیس پاکسازی‌شده و بدون داده ساختگی (صفر) با موفقیت راه‌اندازی شد.",
+      "category": "general"
+    }
+  ]
+}
